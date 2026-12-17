@@ -28,14 +28,16 @@
         }
 
     </style>
-</noscript><meta name="color-scheme" content="only light">
+</noscript><meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#f6f5f0">
 <style>
     :root {
         --theme: #f6f5f0;
         --entry: var(--theme);
     }
+    :root[data-theme="dark"] { color-scheme: dark; --theme: #211f20; --entry: #211f20; --primary: #f1ebe4; --secondary: #c3bab2; --tertiary: #51494a; --content: #e7dfd8; --code-bg: #322e2d; --border: #50474a; } :root[data-theme="light"] { color-scheme: light; } .theme-toggle { margin-left: 1rem; padding: .25rem .55rem; border: 0; border-radius: .35rem; background: transparent; color: var(--primary); font: inherit; font-size: .8rem; cursor: pointer; } .theme-toggle:focus-visible { outline: 2px solid var(--primary); outline-offset: 3px; }
 </style>
+<script src="./assets/theme.js"></script>
 <meta property="og:url" content="https://www.jakeruotolo.com/">
   <meta property="og:site_name" content="Jake Ruotolo">
   <meta property="og:title" content="Jake Ruotolo">
@@ -59,13 +61,14 @@
   ]
 }
 </script>
-<style>@media (min-width:43.01rem) and (max-width:75.99rem){.research-intro{grid-template-columns:minmax(0,1fr) 46%}} @media (max-width:43rem){.research-intro{display:block}.research-graph{width:min(100%,22rem);margin:1rem auto 0}} @media (min-width:76rem){.research-graph{width:min(34rem,calc(100vw - 59rem))}}</style><style>@media (min-width:43.01rem){.academic-profile .profile-photo{position:relative;align-self:stretch;min-height:0}.post-content .academic-profile .profile-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}}</style><style>.post-content .research-intro{margin-bottom:var(--content-gap);align-items:start}.research-intro>div>p+p{margin-top:1rem}@media(max-width:43rem){.research-intro{display:flex;flex-direction:column}.research-intro>div{display:contents}.research-intro>div>p:first-child{order:0}.research-intro>.research-graph{order:1}.research-intro>div>p+p{order:2;margin-top:1rem}}</style></head>
+<style>@media (min-width:43.01rem) and (max-width:75.99rem){.research-intro{grid-template-columns:minmax(0,1fr) 46%}} @media (max-width:43rem){.research-intro{display:block}.research-graph{width:min(100%,22rem);margin:1rem auto 0}} @media (min-width:76rem){.research-graph{width:min(34rem,calc(100vw - 59rem))}}</style><style>@media (min-width:43.01rem){.academic-profile .profile-photo{position:relative;align-self:stretch;min-height:0}.post-content .academic-profile .profile-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}}</style><style>.post-content .research-intro{margin-bottom:var(--content-gap);align-items:start}.research-intro>div>p+p{margin-top:1rem}@media(max-width:43rem){.research-intro{display:flex;flex-direction:column}.research-intro>div{display:contents}.research-intro>div>p:first-child{order:0}.research-intro>.research-graph{order:1}.research-intro>div>p+p{order:2;margin-top:1rem}}</style><style>:root[data-theme="dark"] .post-content a { color: #e7a3af; } :root[data-theme="dark"] .research-graph img { filter: invert(1) hue-rotate(180deg); mix-blend-mode: lighten; }</style></head>
 
 <body class="list" id="top"><header class="header">
     <nav class="nav">
         <div class="logo">
             <a href="./" accesskey="h" title="Jake Ruotolo (Alt + H)">Jake Ruotolo</a>
             <div class="logo-switches">
+              <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z"/></svg></button>
             </div>
         </div>
         <ul id="menu">
