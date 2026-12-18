@@ -13,7 +13,7 @@
   }
 
   function renderTheme() {
-    const theme = preference || (systemTheme.matches ? "dark" : "light");
+    const theme = preference || "light";
     root.dataset.theme = theme;
     if (!button) return;
     button.setAttribute("aria-pressed", String(theme === "dark"));
